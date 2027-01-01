@@ -5,7 +5,7 @@ date: 2026-12-29 23:28:00 +0900
 categories: Blog
 ---
 
-{: .img-responsive-border}
+![IMG]({{site.baseurl}}/img/2026/20261229_01.jpg){: .img-responsive-border}
 
 出演してきました。
 
@@ -13,7 +13,7 @@ categories: Blog
 
 公式投稿↓
 
-&lt;blockquote class=&quot;twitter-tweet&quot;&gt;&lt;p lang=&quot;ja&quot; dir=&quot;ltr&quot;&gt;詠む会４日目、そして企画全体の千穐楽でした。お陰様で今年もどうにか、すべてのステージを終えることができました。&lt;br&gt;皆様ありがとうございました😊&lt;/p&gt;&amp;mdash; 星の王子さま（プレイラボ公式） (@playlabo2022) &lt;a href=&quot;https://twitter.com/playlabo2022/status/2137908233780302303&quot;&gt;December 29, 2026&lt;/a&gt;&lt;/blockquote&gt; &lt;script async src=&quot;https://platform.x.com/widgets.js&quot; charset=&quot;utf-8&quot;&gt;&lt;/script&gt;
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">詠む会４日目、そして企画全体の千穐楽でした。お陰様で今年もどうにか、すべてのステージを終えることができました。<br>皆様ありがとうございました😊</p>&mdash; 星の王子さま（プレイラボ公式） (@playlabo2022) <a href="https://twitter.com/playlabo2022/status/2137908233780302303">December 29, 2026</a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
 
 何がありがたかったかというと、まず今年も呼んでいただけたこと。俳優として、演劇部の支援をやっている人として、何かしらOKと感じていただけたので今年も呼んでいただけたのだと思います。非常にうれしいことです。
 
@@ -34,7 +34,7 @@ categories: Blog
 
 ##### Twitter
 
-&lt;a href=&quot;https://twitter.com/ya_ze_?ref_src=twsrc%5Etfw&quot; class=&quot;twitter-follow-button&quot; data-show-count=&quot;false&quot;&gt;Follow @ya_ze_&lt;/a&gt;&lt;script async src=&quot;https://platform.twitter.com/widgets.js&quot; charset=&quot;utf-8&quot;&gt;&lt;/script&gt;
+<a href="https://twitter.com/ya_ze_?ref_src=twsrc%5Etfw" class="twitter-follow-button" data-show-count="false">Follow @ya_ze_</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 
 ##### LINE
@@ -42,6 +42,6 @@ categories: Blog
 サービス内容や記事の更新について通知します（週に一度ぐらいの頻度です）。
 ご登録よろしくお願いします。
 
-{: .img-responsive}
+![LINE@]({{site.baseurl}}/img/lineat.png){: .img-responsive}
 
-&lt;a href=&quot;https://line.me/R/ti/p/%40tqt3140x&quot;&gt;&lt;img height=&quot;36&quot; border=&quot;0&quot; alt=&quot;友だち追加&quot; src=&quot;https://scdn.line-apps.com/n/line_add_friends/btn/ja.png&quot;&gt;&lt;/a&gt;
+<a href="https://line.me/R/ti/p/%40tqt3140x"><img height="36" border="0" alt="友だち追加" src="https://scdn.line-apps.com/n/line_add_friends/btn/ja.png"></a>

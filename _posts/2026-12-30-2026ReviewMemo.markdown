@@ -5,7 +5,7 @@ date: 2026-12-30 22:40:00 +0900
 categories: Blog
 ---
 
-{: .img-responsive-border}
+![IMG]({{site.baseurl}}/img/2026/20261230_01.jpeg){: .img-responsive-border}
 
 ふりかえります！　忘れてるものもきっとある（よくない）。
 
@@ -125,7 +125,7 @@ FIVECRANEGAMEの人として宮古島へ渡りました。初の宮古島。超�
 
 ##### Twitter
 
-&lt;a href=&quot;https://twitter.com/ya_ze_?ref_src=twsrc%5Etfw&quot; class=&quot;twitter-follow-button&quot; data-show-count=&quot;false&quot;&gt;Follow @ya_ze_&lt;/a&gt;&lt;script async src=&quot;https://platform.twitter.com/widgets.js&quot; charset=&quot;utf-8&quot;&gt;&lt;/script&gt;
+<a href="https://twitter.com/ya_ze_?ref_src=twsrc%5Etfw" class="twitter-follow-button" data-show-count="false">Follow @ya_ze_</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 
 ##### LINE
@@ -133,6 +133,6 @@ FIVECRANEGAMEの人として宮古島へ渡りました。初の宮古島。超�
 サービス内容や記事の更新について通知します（週に一度ぐらいの頻度です）。
 ご登録よろしくお願いします。
 
-{: .img-responsive}
+![LINE@]({{site.baseurl}}/img/lineat.png){: .img-responsive}
 
-&lt;a href=&quot;https://line.me/R/ti/p/%40tqt3140x&quot;&gt;&lt;img height=&quot;36&quot; border=&quot;0&quot; alt=&quot;友だち追加&quot; src=&quot;https://scdn.line-apps.com/n/line_add_friends/btn/ja.png&quot;&gt;&lt;/a&gt;
+<a href="https://line.me/R/ti/p/%40tqt3140x"><img height="36" border="0" alt="友だち追加" src="https://scdn.line-apps.com/n/line_add_friends/btn/ja.png"></a>
